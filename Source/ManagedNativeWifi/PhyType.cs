@@ -75,9 +75,14 @@ public enum PhyType
 	He,
 
 	/// <summary>
-	/// Extremely high-throughput (EHT) 802.11be PHY
+	/// Extremely High Throughput (EHT) 802.11be PHY
 	/// </summary>
 	Eht,
+
+	/// <summary>
+	/// Ultra High Reliability (UHR) 802.11bn PHY
+	/// </summary>
+	Uhr,
 
 	/// <summary>
 	/// The start of the range that is used to define proprietary PHY types that are developed by
@@ -110,6 +115,7 @@ internal static class PhyTypeConverter
 			DOT11_PHY_TYPE.dot11_phy_type_dmg => PhyType.Dmg,
 			DOT11_PHY_TYPE.dot11_phy_type_he => PhyType.He,
 			DOT11_PHY_TYPE.dot11_phy_type_eht => PhyType.Eht,
+			DOT11_PHY_TYPE.dot11_phy_type_uhr => PhyType.Uhr,
 			DOT11_PHY_TYPE.dot11_phy_type_IHV_start => PhyType.IhvStart,
 			DOT11_PHY_TYPE.dot11_phy_type_IHV_end => PhyType.IhvEnd,
 			_ => PhyType.Unknown,
@@ -132,6 +138,7 @@ internal static class PhyTypeConverter
 			PhyType.Dmg => DOT11_PHY_TYPE.dot11_phy_type_dmg,
 			PhyType.He => DOT11_PHY_TYPE.dot11_phy_type_he,
 			PhyType.Eht => DOT11_PHY_TYPE.dot11_phy_type_eht,
+			PhyType.Uhr => DOT11_PHY_TYPE.dot11_phy_type_uhr,
 			PhyType.IhvStart => DOT11_PHY_TYPE.dot11_phy_type_IHV_start,
 			PhyType.IhvEnd => DOT11_PHY_TYPE.dot11_phy_type_IHV_end,
 			_ => DOT11_PHY_TYPE.dot11_phy_type_unknown,
@@ -161,6 +168,7 @@ public static class PhyTypeExtension
 			PhyType.Dmg => "ad",
 			PhyType.He => "ax",
 			PhyType.Eht => "be",
+			PhyType.Uhr => "bn",
 			_ => null
 		};
 	}

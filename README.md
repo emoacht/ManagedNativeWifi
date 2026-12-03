@@ -254,6 +254,10 @@ The returned Tuple has `result` member and if the wireless interface is not conn
 
 ## Release Notes
 
+Ver 3.2.0 2026-12-4
+
+ - __Add:__ UHR PhyType (Wi-Fi 8)
+
 Ver 3.1.0 2026-10-2
 
  - __Add:__ ReasonCode and ReasonMeaning properties to ConnectionNotificationData - These supplement information for ConnectionChanged event.

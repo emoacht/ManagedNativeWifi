@@ -751,6 +751,7 @@ internal static class NativeMethod
 		dot11_phy_type_dmg = 9,    // 11ad
 		dot11_phy_type_he = 10,    // 11ax
 		dot11_phy_type_eht = 11,   // 11be
+		dot11_phy_type_uhr = 12,   // 11bn
 
 		dot11_phy_type_IHV_start = 0x80000000,
 		dot11_phy_type_IHV_end = 0xffffffff
